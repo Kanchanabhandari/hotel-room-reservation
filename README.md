@@ -35,13 +35,7 @@ Optimized room selection based on travel time
 React (Vite)
 JavaScript
 CSS
-
 Vercel (Deployment)
-[Live Demo](https://hotel-room-reservation-seven.vercel.app/)
 
 🔗 Live Application:
-👉 Add your Vercel live link here
-
-📂 Repository
-
-This repository contains the complete source code for the Hotel Room Reservation System developed as part of the Unstop SDE-3 Assessment.
+[Live Demo](https://hotel-room-reservation-seven.vercel.app/)
